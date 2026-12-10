@@ -1,88 +1,92 @@
 ﻿job_title,company,salary,location,experience,skills,raw_date
-Solution Architect,Amentum,38826-38826,"Bristol, South West England (GB)",5+ years,IT General Skills,2026-12-09
-Solution Architect,Amentum,40062-40062,UK (GB),5+ years,IT General Skills,2026-12-09
-Solution Architect,Amentum,36938-36938,"Cardiff, Cardiff County (GB)",5+ years,IT General Skills,2026-12-09
-Assistant General Counsel - Technology & AI Contracting,Ferguson Enterprises,136803-224400,US (US),1-3 years,IT General Skills,2026-12-09
-Investigation Support Analyst,Evolver Federal,135000-142000,"Suitland, Prince George's County (US)",1-3 years,"Windows, Networking, Hardware, Troubleshooting",2026-12-09
-Network Engineer,Evolver,119915-119915,"Mount Rainier, Prince George's County (US)",1-3 years,"Cisco, Networking, CCNA, Firewall, VPN",2026-12-09
-Investigation Support Analyst,Evolver,91472-91472,"Camp Springs, Prince George's County (US)",1-3 years,"Windows, Networking, Hardware, Troubleshooting",2026-12-09
-Network Engineer,Evolver Federal,100000-115000,"Crystal, Arlington County (US)",1-3 years,"Cisco, Networking, CCNA, Firewall, VPN",2026-12-09
-Sr Internal Control SME – Army National Guard,RadiantHire Solutions Inc.,135000-150000,"Arlington, Arlington County (US)",0-1 year,IT General Skills,2026-12-09
-Technical Writer,ITA International,94401-94401,"Newport News, Newport News City (US)",1-3 years,IT General Skills,2026-12-09
-Senior Cloud Information System Security Engineer,ManTech International,170896-170896,"Huntsville, Madison County (US)",3-5 years,"AWS, GCP hoặc Azure, Terraform, Docker, Linux",2026-12-09
-IT Asset Manager,Evolver Federal,90000-110000,"Fort Myer, Arlington County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-09
-IT Asset Manager,Evolver,140046-140046,"State Farm, Arlington County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-09
-Senior Infrastructure Engineer - Data Protection,USAA,124417-124417,"Charlotte, Mecklenburg County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-09
-Senior Infrastructure Engineer - Data Protection,USAA,120715-120715,"Phoenix, Maricopa County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-09
-Senior Infrastructure Engineer - Data Protection,USAA,131872-131872,"Colorado Springs, El Paso County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-09
-Technical Writer,CACI International,134747-134747,"Fort Myer, Arlington County (US)",1-3 years,IT General Skills,2026-12-09
-Senior Systems Engineer (Engineer Systems 5),Huntington Ingalls Industries,138844-138844,"Driver, Suffolk City (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-09
-Technical Writer,CACI,70800-148600,"Arlington, Arlington County (US)",1-3 years,IT General Skills,2026-12-09
-Testing Lead / Manager,Spatial Front,100000-160000,US (US),3-5 years,"Leadership, Project Management, Communication",2026-12-09
-Engineering Technical Account Manager (Cloud),BMO Financial Group,141763-141763,"Illinois Medical District, Chicago (US)",5+ years,"AWS, GCP hoặc Azure, Terraform, Docker, Linux",2026-12-09
-Engineering Technical Account Manager (Cloud),BMO Financial Group,135178-135178,US (US),5+ years,"AWS, GCP hoặc Azure, Terraform, Docker, Linux",2026-12-09
-Engineering Technical Account Manager (Cloud),BMO Financial Group,169842-169842,"West Milwaukee, Milwaukee County (US)",5+ years,"AWS, GCP hoặc Azure, Terraform, Docker, Linux",2026-12-09
-Tier 2 Service Desk Technician,Evolver Federal,60000-65000,"Crystal, Arlington County (US)",1-3 years,IT General Skills,2026-12-09
-Engineering Technical Account Manager (Cloud),Bank of Montreal,100000-220000,"Chicago, Cook County (US)",5+ years,"AWS, GCP hoặc Azure, Terraform, Docker, Linux",2026-12-09
-IT Sales Executive / Business Development Executive,AH Infotech,107072-107072,US (US),1-3 years,IT General Skills,2026-12-09
-Tier 2 Service Desk Technician,Evolver,59391-59391,"Mount Rainier, Prince George's County (US)",1-3 years,IT General Skills,2026-12-09
-"Associate Engineer, Technology II",AbbVie,108766-108766,"Huntington, Orange County (US)",1-3 years,"Git, Programming, Problem Solving, SQL",2026-12-09
-Tier 2 Deskside Support Technician,Evolver Federal,60000-68000,"East Long Beach, Los Angeles County (US)",1-3 years,"Windows, Networking, Hardware, Troubleshooting",2026-12-09
-Senior Security Systems Integrator & Installer,Evolver ESS,65167-65167,US (US),3-5 years,"Penetration Testing, SIEM, Firewall, Linux, SOC",2026-12-09
-Insider Threat Support Analyst,Evolver Federal,120000-130000,"Suitland, Prince George's County (US)",1-3 years,"Windows, Networking, Hardware, Troubleshooting",2026-12-09
-Senior Security Engineer,Evolver Federal,160000-190000,"Rosslyn, Arlington County (US)",3-5 years,"Penetration Testing, SIEM, Firewall, Linux, SOC",2026-12-09
-Senior Full Stack Developer,Evolver Federal,175000-180000,"Rosslyn, Arlington County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-09
-Configuration Manager,Evolver Federal,120000-130000,"Fort Myer, Arlington County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-09
-Senior Full Stack Developer,Evolver,163457-163457,"Mount Rainier, Prince George's County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-09
-Insider Threat Support Analyst,Evolver,138822-138822,"Camp Springs, Prince George's County (US)",1-3 years,"Windows, Networking, Hardware, Troubleshooting",2026-12-09
-Configuration Manager,Evolver,119576-119576,"State Farm, Arlington County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-09
-Senior Security Engineer,Evolver,186916-186916,"Mount Rainier, Prince George's County (US)",3-5 years,"Penetration Testing, SIEM, Firewall, Linux, SOC",2026-12-09
-Program Manager,DecisionPoint,77391-77391,"Wpafb, Greene County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-09
-Program Manager,Decisionpoint Corporation,81496-81496,"Wright-Patterson Air Force Base, Greene County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-09
-Tier 2 Deskside Support Technician,Evolver,77182-77182,"East Long Beach, Los Angeles County (US)",1-3 years,"Windows, Networking, Hardware, Troubleshooting",2026-12-09
-Brillient Talent Community,Brillient Corporation,72627-72627,"Reston, Fairfax County (US)",1-3 years,IT General Skills,2026-12-09
-Business Development Director (CMS),GD Information Technology,187179-253000,"Fairview Park, Cuyahoga County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-09
-Expert CNO Developer,ManTech International,222253-222253,"San Antonio, Bexar County (US)",1-3 years,"Git, Programming, Problem Solving, SQL",2026-12-09
-Systems Architect,ManTech International,114887-114887,"Fort Walton Beach, Okaloosa County (US)",5+ years,IT General Skills,2026-12-09
-Join our Talent Network | Future Career Opportunities,Re:Build Manufacturing,128279-128279,US (US),1-3 years,"Cisco, Networking, CCNA, Firewall, VPN",2026-12-09
-"Director, Business Development and Capture Management - DoD IT",NANA Regional Corporation,191474-191474,"Herndon, Fairfax County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-09
-Director of Capture Management (IT Programs),Insight Global,143248-143248,"Herndon, Fairfax County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-09
-Business Development Director (CMS),General Dynamics Information Technology,181134-181134,"West Falls Church, Fairfax County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-09
-Technical Project Manager,Talnt,70000-85000,"Tallmadge, Summit County (US)",5+ years,"Agile, Scrum, JIRA, MS Project, Risk Management",2026-12-09
-Business Development Director (CMS),General Dynamics Information Technology,114367-114367,"Windsor Mill, Baltimore County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-09
-Business Analyst,Evolver Federal,80000-100000,"Placitas, Sandoval County (US)",1-3 years,"SQL, Excel, Power BI, Business Analysis, BPMN",2026-12-09
-Business Analyst,Evolver,84182-84182,"Alameda, Bernalillo County (US)",1-3 years,"SQL, Excel, Power BI, Business Analysis, BPMN",2026-12-09
-Engineering Technical Account Manager (Cloud),BMO Financial Group,139416-139416,US (US),5+ years,"AWS, GCP hoặc Azure, Terraform, Docker, Linux",2026-12-09
-Engineering Technical Account Manager (Cloud),Bank of Montreal,100000-220000,US (US),5+ years,"AWS, GCP hoặc Azure, Terraform, Docker, Linux",2026-12-09
-Associate Director of Institutional and Business Analytics (Engineering Business Office) - Staff,Johns Hopkins University,159012-159012,"Druid, Baltimore (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-09
-ITSM Administrator / Automation Engineer,Evolver Federal,130000-140000,"Crystal, Arlington County (US)",1-3 years,"Git, Programming, Problem Solving, SQL",2026-12-09
-Mainframe CICS Systems Programmer Senior,USAA,161788-161788,"Charlotte, Mecklenburg County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-09
-Mainframe CICS Systems Programmer Senior,USAA,156975-156975,"Phoenix, Maricopa County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-09
-Mainframe CICS Systems Programmer Senior,USAA,171483-171483,"Colorado Springs, El Paso County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-09
-ITSM Administrator / Automation Engineer,Evolver,140518-140518,"Mount Rainier, Prince George's County (US)",1-3 years,"Git, Programming, Problem Solving, SQL",2026-12-09
-Business Intelligence Developer Senior,Gentiva,132107-132107,"Atlanta, Fulton County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-09
-General Paralegal,Evolver Federal,80000-85000,"Washington, D.C., US (US)",1-3 years,IT General Skills,2026-12-09
-Application Developer / Java Full-Stack Developer / Software Engineer (Web Applications),MANTECH,139148-139148,"Chantilly, Fairfax County (US)",1-3 years,"Java, Spring Boot, SQL, Git, REST API",2026-12-09
-Business Intelligence Developer Senior,N/A,129389-129389,"Vinnings, Cobb County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-09
-Mainframe CICS Systems Programmer Senior,"Pyramid, Inc",124800-145600,"San Antonio, Bexar County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-09
-AI Architect,Software AG,175000-190000,"Reston, Fairfax County (US)",5+ years,IT General Skills,2026-12-09
-"Vice President, Application Engineering",Sand Tech,176020-176020,US (US),5+ years,"Git, Programming, Problem Solving, SQL",2026-12-09
-Independent Technology Sales/ Client Partner,Saven Technologies,149993-149993,US (US),1-3 years,IT General Skills,2026-12-09
-Software Engineer,MANTECH,170556-170556,"Fort Meade, Meade County (US)",1-3 years,"Git, Programming, Problem Solving, SQL",2026-12-09
-Technical Sourcer,MANTECH,123778-123778,"Herndon, Fairfax County (US)",1-3 years,IT General Skills,2026-12-09
-Senior Discovery Paralegal,Evolver Federal,95000-105000,"Rosslyn, Arlington County (US)",3-5 years,IT General Skills,2026-12-09
-Discovery Paralegal,Evolver Federal,85000-95000,"Rosslyn, Arlington County (US)",1-3 years,IT General Skills,2026-12-09
-Perplexity/AI Integration Lead,Koniag Government Services,120691-120691,"Washington, Washington, D.C. (US)",3-5 years,"Leadership, Project Management, Communication",2026-12-09
-Perplexity/AI Integration Lead,Koniag Government Services,127917-127917,"Washington, D.C., US (US)",3-5 years,"Leadership, Project Management, Communication",2026-12-09
-CSV Engineer,Alliance Biotech Solutions,163888-163888,"Raleigh, Wake County (US)",1-3 years,"Git, Programming, Problem Solving, SQL",2026-12-09
-Director - Capture Management - TSPG,NANA Regional Corporation,212397-212397,"Herndon, Fairfax County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-09
-IT Policy & Standards Lead (Healthcare),Raffles Medical Group Ltd,1440-2160,Singapore (SG),3-5 years,"Leadership, Project Management, Communication",2026-12-09
-"Senior Specialist, IT Policy and Standards",Raffles Medical Group Ltd,1440-2160,Singapore (SG),3-5 years,IT General Skills,2026-12-09
-Recruitment Manager- IT,Cynet Corp,Negotiable,India (IN),5+ years,"Figma, Adobe XD, User Research, Prototyping",2026-12-09
-Sales executive (Recruitment),Bayrecruit,Negotiable,India (IN),1-3 years,"Figma, Adobe XD, User Research, Prototyping",2026-12-09
-EntryLevel IT Summer Intern Data Analytics Software Development and,remote zest jobs,Negotiable,India (IN),0-1 year,IT General Skills,2026-12-09
-Join Our Talent Pool - Future Remote Opportunities,CrewBloom,Negotiable,India (IN),1-3 years,IT General Skills,2026-12-09
-Lead IT Recruiter,Incruiter,600000-1000000,"Bangalore, Karnataka (IN)",3-5 years,"Figma, Adobe XD, User Research, Prototyping",2026-12-09
-Associate – Utility Transformation– Advisory– Gurugram,PricewaterhouseCoopers,Negotiable,India (IN),1-3 years,IT General Skills,2026-12-09
-Onboarding Team Lead(Staffing Recruititng Agency),Incruiter,200000-1200000,"Bangalore, Karnataka (IN)",3-5 years,"Figma, Adobe XD, User Research, Prototyping",2026-12-09
-Inside Sales Executive,iTech India Private Limited,200000-500000,"Chennai, Tamil Nadu (IN)",1-3 years,IT General Skills,2026-12-09
+Solution Architect,Amentum,38826-38826,"Bristol, South West England (GB)",5+ years,IT General Skills,2026-12-10
+Solution Architect,Amentum,40062-40062,UK (GB),5+ years,IT General Skills,2026-12-10
+Solution Architect,Amentum,36938-36938,"Cardiff, Cardiff County (GB)",5+ years,IT General Skills,2026-12-10
+Senior Systems Engineer (Engineer Systems 5),HII MISSION TECHNOLOGIES,157198-157198,"Driver, Suffolk City (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+Risk Management Framework (RMF) Manager,Evolver,113188-113188,"South Norfolk, Chesapeake City (US)",5+ years,"Leadership, Project Management, Communication",2026-12-10
+Systems Administrator III,Evolver,105520-105520,"Quaker Hill, New London County (US)",1-3 years,IT General Skills,2026-12-10
+Systems Administrator III,Evolver,103097-103097,"South Norfolk, Chesapeake City (US)",1-3 years,IT General Skills,2026-12-10
+Systems Administrator III,Evolver,83250-83250,US (US),1-3 years,IT General Skills,2026-12-10
+Assistant General Counsel - Technology & AI Contracting,Ferguson Enterprises,136803-224400,US (US),1-3 years,IT General Skills,2026-12-10
+Investigation Support Analyst,Evolver Federal,135000-142000,"Suitland, Prince George's County (US)",1-3 years,"Windows, Networking, Hardware, Troubleshooting",2026-12-10
+Network Engineer,Evolver,119915-119915,"Mount Rainier, Prince George's County (US)",1-3 years,"Cisco, Networking, CCNA, Firewall, VPN",2026-12-10
+Investigation Support Analyst,Evolver,91472-91472,"Camp Springs, Prince George's County (US)",1-3 years,"Windows, Networking, Hardware, Troubleshooting",2026-12-10
+Network Engineer,Evolver Federal,100000-115000,"Crystal, Arlington County (US)",1-3 years,"Cisco, Networking, CCNA, Firewall, VPN",2026-12-10
+Sr Internal Control SME – Army National Guard,RadiantHire Solutions Inc.,135000-150000,"Arlington, Arlington County (US)",0-1 year,IT General Skills,2026-12-10
+Technical Writer,ITA International,94401-94401,"Newport News, Newport News City (US)",1-3 years,IT General Skills,2026-12-10
+IT Asset Manager,Evolver Federal,90000-110000,"Fort Myer, Arlington County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-10
+IT Asset Manager,Evolver,140046-140046,"State Farm, Arlington County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-10
+Senior Infrastructure Engineer - Data Protection,USAA,124417-124417,"Charlotte, Mecklenburg County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+Senior Infrastructure Engineer - Data Protection,USAA,120715-120715,"Phoenix, Maricopa County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+Senior Infrastructure Engineer - Data Protection,USAA,131872-131872,"Colorado Springs, El Paso County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+Technical Writer,CACI International,134747-134747,"Fort Myer, Arlington County (US)",1-3 years,IT General Skills,2026-12-10
+Senior Systems Engineer (Engineer Systems 5),Huntington Ingalls Industries,138844-138844,"Driver, Suffolk City (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+Technical Writer,CACI,70800-148600,"Arlington, Arlington County (US)",1-3 years,IT General Skills,2026-12-10
+Testing Lead / Manager,Spatial Front,100000-160000,US (US),3-5 years,"Leadership, Project Management, Communication",2026-12-10
+Engineering Technical Account Manager (Cloud),BMO Financial Group,141763-141763,"Illinois Medical District, Chicago (US)",5+ years,"AWS, GCP hoặc Azure, Terraform, Docker, Linux",2026-12-10
+Engineering Technical Account Manager (Cloud),BMO Financial Group,135178-135178,US (US),5+ years,"AWS, GCP hoặc Azure, Terraform, Docker, Linux",2026-12-10
+Engineering Technical Account Manager (Cloud),BMO Financial Group,169842-169842,"West Milwaukee, Milwaukee County (US)",5+ years,"AWS, GCP hoặc Azure, Terraform, Docker, Linux",2026-12-10
+Tier 2 Service Desk Technician,Evolver Federal,60000-65000,"Crystal, Arlington County (US)",1-3 years,IT General Skills,2026-12-10
+Engineering Technical Account Manager (Cloud),Bank of Montreal,100000-220000,"Chicago, Cook County (US)",5+ years,"AWS, GCP hoặc Azure, Terraform, Docker, Linux",2026-12-10
+IT Sales Executive / Business Development Executive,AH Infotech,107072-107072,US (US),1-3 years,IT General Skills,2026-12-10
+Tier 2 Service Desk Technician,Evolver,59391-59391,"Mount Rainier, Prince George's County (US)",1-3 years,IT General Skills,2026-12-10
+"Associate Engineer, Technology II",AbbVie,108766-108766,"Huntington, Orange County (US)",1-3 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+Tier 2 Deskside Support Technician,Evolver Federal,60000-68000,"East Long Beach, Los Angeles County (US)",1-3 years,"Windows, Networking, Hardware, Troubleshooting",2026-12-10
+Senior Security Systems Integrator & Installer,Evolver ESS,65167-65167,US (US),3-5 years,"Penetration Testing, SIEM, Firewall, Linux, SOC",2026-12-10
+Insider Threat Support Analyst,Evolver Federal,120000-130000,"Suitland, Prince George's County (US)",1-3 years,"Windows, Networking, Hardware, Troubleshooting",2026-12-10
+Senior Security Engineer,Evolver Federal,160000-190000,"Rosslyn, Arlington County (US)",3-5 years,"Penetration Testing, SIEM, Firewall, Linux, SOC",2026-12-10
+Senior Full Stack Developer,Evolver Federal,175000-180000,"Rosslyn, Arlington County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+Configuration Manager,Evolver Federal,120000-130000,"Fort Myer, Arlington County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-10
+Senior Full Stack Developer,Evolver,163457-163457,"Mount Rainier, Prince George's County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+Insider Threat Support Analyst,Evolver,138822-138822,"Camp Springs, Prince George's County (US)",1-3 years,"Windows, Networking, Hardware, Troubleshooting",2026-12-10
+Configuration Manager,Evolver,119576-119576,"State Farm, Arlington County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-10
+Senior Security Engineer,Evolver,186916-186916,"Mount Rainier, Prince George's County (US)",3-5 years,"Penetration Testing, SIEM, Firewall, Linux, SOC",2026-12-10
+Program Manager,DecisionPoint,77391-77391,"Wpafb, Greene County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-10
+Program Manager,Decisionpoint Corporation,81496-81496,"Wright-Patterson Air Force Base, Greene County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-10
+Tier 2 Deskside Support Technician,Evolver,77182-77182,"East Long Beach, Los Angeles County (US)",1-3 years,"Windows, Networking, Hardware, Troubleshooting",2026-12-10
+Brillient Talent Community,Brillient Corporation,72627-72627,"Reston, Fairfax County (US)",1-3 years,IT General Skills,2026-12-10
+Business Development Director (CMS),GD Information Technology,187179-253000,"Fairview Park, Cuyahoga County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-10
+Expert CNO Developer,ManTech International,222253-222253,"San Antonio, Bexar County (US)",1-3 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+Systems Architect,ManTech International,114887-114887,"Fort Walton Beach, Okaloosa County (US)",5+ years,IT General Skills,2026-12-10
+Join our Talent Network | Future Career Opportunities,Re:Build Manufacturing,128279-128279,US (US),1-3 years,"Cisco, Networking, CCNA, Firewall, VPN",2026-12-10
+"Director, Business Development and Capture Management - DoD IT",NANA Regional Corporation,191474-191474,"Herndon, Fairfax County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-10
+Director of Capture Management (IT Programs),Insight Global,143248-143248,"Herndon, Fairfax County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-10
+Business Development Director (CMS),General Dynamics Information Technology,181134-181134,"West Falls Church, Fairfax County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-10
+Technical Project Manager,Talnt,70000-85000,"Tallmadge, Summit County (US)",5+ years,"Agile, Scrum, JIRA, MS Project, Risk Management",2026-12-10
+Business Development Director (CMS),General Dynamics Information Technology,114367-114367,"Windsor Mill, Baltimore County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-10
+Business Analyst,Evolver Federal,80000-100000,"Placitas, Sandoval County (US)",1-3 years,"SQL, Excel, Power BI, Business Analysis, BPMN",2026-12-10
+Business Analyst,Evolver,84182-84182,"Alameda, Bernalillo County (US)",1-3 years,"SQL, Excel, Power BI, Business Analysis, BPMN",2026-12-10
+Engineering Technical Account Manager (Cloud),BMO Financial Group,139416-139416,US (US),5+ years,"AWS, GCP hoặc Azure, Terraform, Docker, Linux",2026-12-10
+Engineering Technical Account Manager (Cloud),Bank of Montreal,100000-220000,US (US),5+ years,"AWS, GCP hoặc Azure, Terraform, Docker, Linux",2026-12-10
+Associate Director of Institutional and Business Analytics (Engineering Business Office) - Staff,Johns Hopkins University,159012-159012,"Druid, Baltimore (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+ITSM Administrator / Automation Engineer,Evolver Federal,130000-140000,"Crystal, Arlington County (US)",1-3 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+Mainframe CICS Systems Programmer Senior,USAA,161788-161788,"Charlotte, Mecklenburg County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+Mainframe CICS Systems Programmer Senior,USAA,156975-156975,"Phoenix, Maricopa County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+Mainframe CICS Systems Programmer Senior,USAA,171483-171483,"Colorado Springs, El Paso County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+ITSM Administrator / Automation Engineer,Evolver,140518-140518,"Mount Rainier, Prince George's County (US)",1-3 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+Business Intelligence Developer Senior,Gentiva,132107-132107,"Atlanta, Fulton County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+General Paralegal,Evolver Federal,80000-85000,"Washington, D.C., US (US)",1-3 years,IT General Skills,2026-12-10
+Application Developer / Java Full-Stack Developer / Software Engineer (Web Applications),MANTECH,139148-139148,"Chantilly, Fairfax County (US)",1-3 years,"Java, Spring Boot, SQL, Git, REST API",2026-12-10
+Business Intelligence Developer Senior,N/A,129389-129389,"Vinnings, Cobb County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+Mainframe CICS Systems Programmer Senior,"Pyramid, Inc",124800-145600,"San Antonio, Bexar County (US)",3-5 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+AI Architect,Software AG,175000-190000,"Reston, Fairfax County (US)",5+ years,IT General Skills,2026-12-10
+"Vice President, Application Engineering",Sand Tech,176020-176020,US (US),5+ years,"Git, Programming, Problem Solving, SQL",2026-12-10
+Independent Technology Sales/ Client Partner,Saven Technologies,149993-149993,US (US),1-3 years,IT General Skills,2026-12-10
+Software Engineer,MANTECH,170556-170556,"Fort Meade, Meade County (US)",1-3 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+Technical Sourcer,MANTECH,123778-123778,"Herndon, Fairfax County (US)",1-3 years,IT General Skills,2026-12-10
+Senior Discovery Paralegal,Evolver Federal,95000-105000,"Rosslyn, Arlington County (US)",3-5 years,IT General Skills,2026-12-10
+Discovery Paralegal,Evolver Federal,85000-95000,"Rosslyn, Arlington County (US)",1-3 years,IT General Skills,2026-12-10
+Perplexity/AI Integration Lead,Koniag Government Services,120691-120691,"Washington, Washington, D.C. (US)",3-5 years,"Leadership, Project Management, Communication",2026-12-10
+Perplexity/AI Integration Lead,Koniag Government Services,127917-127917,"Washington, D.C., US (US)",3-5 years,"Leadership, Project Management, Communication",2026-12-10
+CSV Engineer,Alliance Biotech Solutions,163888-163888,"Raleigh, Wake County (US)",1-3 years,"Git, Programming, Problem Solving, SQL",2026-12-10
+Director - Capture Management - TSPG,NANA Regional Corporation,212397-212397,"Herndon, Fairfax County (US)",5+ years,"Leadership, Project Management, Communication",2026-12-10
+IT Policy & Standards Lead (Healthcare),Raffles Medical Group Ltd,1440-2160,Singapore (SG),3-5 years,"Leadership, Project Management, Communication",2026-12-10
+"Senior Specialist, IT Policy and Standards",Raffles Medical Group Ltd,1440-2160,Singapore (SG),3-5 years,IT General Skills,2026-12-10
+Recruitment Manager- IT,Cynet Corp,Negotiable,India (IN),5+ years,"Figma, Adobe XD, User Research, Prototyping",2026-12-10
+Sales executive (Recruitment),Bayrecruit,Negotiable,India (IN),1-3 years,"Figma, Adobe XD, User Research, Prototyping",2026-12-10
+EntryLevel IT Summer Intern Data Analytics Software Development and,remote zest jobs,Negotiable,India (IN),0-1 year,IT General Skills,2026-12-10
+Join Our Talent Pool - Future Remote Opportunities,CrewBloom,Negotiable,India (IN),1-3 years,IT General Skills,2026-12-10
+Lead IT Recruiter,Incruiter,600000-1000000,"Bangalore, Karnataka (IN)",3-5 years,"Figma, Adobe XD, User Research, Prototyping",2026-12-10
+Associate – Utility Transformation– Advisory– Gurugram,PricewaterhouseCoopers,Negotiable,India (IN),1-3 years,IT General Skills,2026-12-10
+Onboarding Team Lead(Staffing Recruititng Agency),Incruiter,200000-1200000,"Bangalore, Karnataka (IN)",3-5 years,"Figma, Adobe XD, User Research, Prototyping",2026-12-10
+Inside Sales Executive,iTech India Private Limited,200000-500000,"Chennai, Tamil Nadu (IN)",1-3 years,IT General Skills,2026-12-10
